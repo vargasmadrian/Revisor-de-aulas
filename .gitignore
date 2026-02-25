@@ -4,7 +4,6 @@
 *.txt
 
 # Archivos de datos generados
-aulas_con_rubricas.csv
 
 # Archivos del sistema y editores
 .DS_Store
