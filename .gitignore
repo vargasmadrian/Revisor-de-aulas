@@ -1,0 +1,16 @@
+# Logs y archivos de depuración
+*.png
+*.html
+*.txt
+
+# Archivos de datos generados
+aulas_con_rubricas.csv
+
+# Archivos del sistema y editores
+.DS_Store
+*.code-workspace
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
