@@ -75,10 +75,11 @@ def process_courses():
         time.sleep(2)
         print("Login exitoso.")
 
-        # Iterar sobre las 20 primeras aulas
-        for i, course in enumerate(courses[:20]):
+        # Iterar sobre todas las aulas
+        total_courses = len(courses)
+        for i, course in enumerate(courses):
             nrc = course['NRC']
-            print(f"\n[{i+1}/20] Revisando NRC: {nrc} ...", end=" ")
+            print(f"\n[{i+1}/{total_courses}] Revisando NRC: {nrc} ...", end=" ")
             
             # Reset defaults
             course['ESTADO_RUBRICA'] = "1"
@@ -235,7 +236,7 @@ def process_courses():
         with open('aulas_con_rubricas.csv', mode='w', encoding='utf-8', newline='') as f:
             writer = csv.DictWriter(f, fieldnames=fieldnames)
             writer.writeheader()
-            writer.writerows(courses[:20])
+            writer.writerows(courses)
             
         print("\n\nProceso completado.")
         print("Los resultados se han guardado exitosamente en: aulas_con_rubricas.csv")
